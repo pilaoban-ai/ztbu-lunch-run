@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: data:">
+<title>干饭行动 · 四人联调</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#101e2a;color:#f8f6e9;font:15px system-ui,sans-serif}
+main{max-width:1360px;margin:auto;padding:14px 3vw}header,nav{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+header{justify-content:space-between}h1{font-size:20px;margin:4px 0}small{color:#8adcc2}nav{margin:10px 0 14px}
+button{border:1px solid #435363;border-radius:5px;background:#1c3243;color:white;font:inherit;font-size:14px;padding:.32em .64em;cursor:pointer}
+button:hover{border-color:#ffcb5f}button[aria-pressed=true]{background:#ffcb5f;color:#122433;font-weight:bold}
+#stage{aspect-ratio:16/9;position:relative;background:#3c5264;isolation:isolate;overflow:hidden}
+canvas,#hud{position:absolute;inset:0;width:100%;height:100%}footer{color:#b0c5d2;margin:12px 0;line-height:1.6}
+a{color:#ffcb5f}#error{white-space:pre-wrap;color:#ffc595}
+</style></head>
+<body><main><header><h1>干饭行动　/　协作预览</h1><small>LUNCH-1　·　固定测试镜头，非游戏成品</small></header>
+<nav id="cases"></nav><div id="error"></div>
+<section id="stage"><div id="hud"></div></section>
+<footer><span id="status">请通过 node tools/serve.mjs 打开本页</span>　·　点击上方按钮测试状态，保存代码后刷新。　<a href="?ui=1">仅看界面</a>　<a href="/lab.html">完整场景</a></footer>
+</main><script type="module" src="./tools/lab.mjs"></script></body></html>
