@@ -2,9 +2,9 @@
 
 **下课铃一响，食堂只剩最后一份鸡腿饭。三个人冲出教学楼，谁先到谁吃。**
 
-[**下载试玩包（6.8 MB）**](https://github.com/pilaoban-ai/ztbu-lunch-run/releases/download/lunch-2-r3/LUNCH-2-R3.zip)　·　[查看 R3 版本说明](https://github.com/pilaoban-ai/ztbu-lunch-run/releases/tag/lunch-2-r3)
+[**▶ 在线试玩**](https://pilaoban-ai.github.io/ztbu-lunch-run/)　·　[**下载试玩包（6.8 MB）**](https://github.com/pilaoban-ai/ztbu-lunch-run/releases/download/lunch-2-r3/LUNCH-2-R3.zip)　·　[查看 R3 版本说明](https://github.com/pilaoban-ai/ztbu-lunch-run/releases/tag/lunch-2-r3)
 
-解压后，用电脑浏览器打开 **郑工商-光影配乐版.html**，按 **W** 开跑。无需安装，断网也能玩。
+用电脑打开[游戏页面](https://pilaoban-ai.github.io/ztbu-lunch-run/)，选好难度，按 **W** 或点击「开跑」。也可以下载试玩包，解压后打开 **郑工商-光影配乐版.html**，断网也能玩。
 
 ![R3 实机画面，奶龙从中路起跳，蔡徐坤和科比紧跟在两侧](reference/r3-race.jpg)
 
@@ -63,7 +63,7 @@
 <details>
 <summary>开发预览与协作资料</summary>
 
-想玩完整一局，请下载页首的 **LUNCH-2-R3.zip**。仓库主分支保留了团队协作底包，GitHub 自动生成的源码压缩包对应这套底包。
+想玩完整一局，可以在线试玩或下载页首的 **LUNCH-2-R3.zip**。仓库主分支保留了团队协作底包，GitHub 自动生成的源码压缩包对应这套底包。
 
 要查看早期调试页，请安装 Node.js 18 或更高版本，在仓库根目录运行以下命令，打开终端显示的地址即可进入 `lab.html`。
 
